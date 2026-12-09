@@ -1,0 +1,7 @@
+{
+  "name": "会议笔记转 PPT",
+  "slug": "meeting-brief",
+  "version": "0.1.1",
+  "category": "productivity",
+  "tagline": "将会议笔记整理成可演示的汇报幻灯片，突出关键决策、待确认事项和下一步行动。"
+}

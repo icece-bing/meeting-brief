@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ice · 会议简报</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./vendor/pptxgen.bundle.js"></script>
+  <script defer src="./export-pptx.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="brandmark" aria-hidden="true"></span><span>ice</span></div>
+    <span class="connection"><i aria-hidden="true"></i><span id="connection">本地预览</span></span>
+  </header>
+  <main>
+    <h1>会议简报</h1>
+    <p class="intro">把讨论、决策和待办整理成可以带走的汇报 PPT。</p>
+    <div class="workspace">
+      <section class="panel source-panel" aria-labelledby="input-heading">
+        <div class="panel-head">
+          <h2 id="input-heading">会议笔记</h2>
+          <button type="button" id="load-example" class="text-button">载入示例</button>
+        </div>
+        <label class="sr-only" for="notes">会议笔记原文</label>
+        <textarea id="notes" maxlength="12000" placeholder="粘贴会议笔记，保留原始的决定、负责人和截止时间。"></textarea>
+        <div class="input-meta"><span id="char-count"></span></div>
+        <button type="button" class="primary" id="generate" disabled>生成汇报 <span aria-hidden="true">→</span></button>
+        <p class="status" role="status" id="status">在 Anna 中打开应用即可用自己的笔记生成汇报。</p>
+      </section>
+      <section class="panel preview-panel" aria-labelledby="preview-heading">
+        <div class="panel-head"><h2 id="preview-heading">幻灯片预览</h2><span id="deck-source">固定示例</span></div>
+        <div id="slide" class="slide first" aria-live="polite">
+          <div class="slide-top"><span id="slide-section"></span><span class="slide-index" id="slide-index"></span></div>
+          <div class="slide-body"><h3 id="slide-title"></h3><ul id="slide-points"></ul></div>
+          <div class="slide-foot"><span class="rule"></span><span id="deck-title"></span></div>
+        </div>
+        <div class="preview-actions">
+          <div class="pager">
+            <button type="button" id="prev" aria-label="上一页" title="上一页">←</button>
+            <span id="page-count"></span>
+            <button type="button" id="next" aria-label="下一页" title="下一页">→</button>
+          </div>
+          <button type="button" id="download">下载 PPTX <span aria-hidden="true">↓</span></button>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
